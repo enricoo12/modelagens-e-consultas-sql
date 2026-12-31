@@ -25,9 +25,16 @@ Banco de dados para gerenciamento de participantes, campeonatos e inscrições e
 Modelagem completa de um sistema de revenda de veículos cobrindo múltiplos domínios (veículos terrestres, aquáticos e aéreos), além de gestão comercial.
 * **Destaques:** esquema relacional amplo com múltiplas tabelas e consultas utilizando `INNER JOIN` para cruzar informações entre categorias e registros.
 
+### 4. Contact Center — Cobrança (`04-contact-center`)
+Banco de dados relacional para gestão de cobrança, dívidas, negociações, atendimentos e pagamentos em um contact center.
+* **Estrutura:** 16 tabelas e 20 chaves estrangeiras (incluindo schema DDL em `contact_center.sql`, carga DML com 15 registros por tabela em `dados_exemplo.sql` e diagrama DER em PDF).
+* **Destaques:** validação de regras de negócio com `CHECK`, controle de pagamentos parciais, histórico/auditoria de parcelas e relacionamentos N:N (`ATENDIMENTO_DIVIDA`, `NEGOCIACAO_DIVIDA`).
+
 ---
 
 ## 🛠️ Tecnologias Utilizadas
 * **SQL**
 * **MySQL**
 * **VS Code**
+* **MariaDB (XAMPP / phpMyAdmin)**
+* **MySQL Workbench**
